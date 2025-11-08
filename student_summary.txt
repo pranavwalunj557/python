@@ -1,0 +1,4 @@
+Number of students: 5
+Average age of students: 21.80
+Oldest student: Charlie (Age: 25)
+Youngest student: David (Age: 19)

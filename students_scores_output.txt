@@ -1,0 +1,8 @@
+Student Name,Score
+Alice,88.0
+Bob,42.0
+Charlie,79.0
+David,95.0
+Eva,33.0
+
+Average Score: 67.40
